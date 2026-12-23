@@ -1,0 +1,11 @@
+# Third-party datasets: download them, do not redistribute
+data/
+
+# Regenerated outputs
+results/*_features.npz
+results/*_predictions*.csv.gz
+results/*_raw.csv
+
+__pycache__/
+*.pyc
+.venv/
